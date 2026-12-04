@@ -16,8 +16,8 @@
 <a href="https://www.linkedin.com/in/reemmor/">
   <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:hello@reemmor.dev">
-  <img alt="Email hello@reemmor.dev" src="https://img.shields.io/badge/Email-hello%40reemmor.dev-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:reem.mor3@gmail.com">
+  <img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://github.com/reem-mor/peter-pan">
   <img alt="Flagship project: PETER PAN" src="https://img.shields.io/badge/Flagship-PETER_PAN-6E40C9?style=for-the-badge&logo=github&logoColor=white" />
