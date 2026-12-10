@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Re'em Mor 👋
+# Hi, I'm Re'em Mor (Reem Mor) 👋
 
 ### Generative AI Engineer @ Amdocs | Building Agentic AI Systems & Enterprise AI Solutions | Software Engineer
 
