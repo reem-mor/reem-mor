@@ -2,7 +2,7 @@
 
 # Hi, I'm Re'em Mor 👋
 
-### Generative AI Engineer @ Amdocs | Building Agentic AI Systems & Enterprise AI Solutions | Software Engineer
+### AI Engineer @ Amdocs | Building agentic systems for enterprise workflows
 
 <a href="https://github.com/reem-mor/peter-pan">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3500&pause=1000&color=20C997&center=true&vCenter=true&repeat=true&width=660&height=64&lines=Engineering+AI+that+holds+up+in+production;Building+multi-agent+systems+for+enterprise+workflows;Evidence+first.+Guardrails+always.+Humans+in+control." alt="Animated headline: Engineering AI that holds up in production" width="100%" />
@@ -10,9 +10,6 @@
 
 <br />
 
-<a href="https://reemmor.dev">
-  <img alt="Portfolio website" src="https://img.shields.io/badge/Portfolio-reemmor.dev-111111?style=for-the-badge&logo=framer&logoColor=white" />
-</a>
 <a href="https://www.linkedin.com/in/reemmor/">
   <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
@@ -29,7 +26,7 @@
 
 ## 👨‍💻 From production incidents to enterprise AI
 
-I'm a **Generative AI Engineer at Amdocs (amAIz / Cognitive Core)**, working on a **multi-agent AI platform for enterprise telecom billing and customer care**. My work connects **LLM orchestration and MCP integrations** with backend APIs, Python validation, business rules, and automated test scenarios across critical customer and billing entities.
+I'm an **AI Engineer at Amdocs (amAIz / Cognitive Core)**, working on a **multi-agent AI platform for enterprise telecom billing and customer care**. My work connects **LLM orchestration and MCP integrations** with backend APIs, Python validation, business rules, and automated test scenarios across critical customer and billing entities.
 
 Before AI engineering, I worked in **SRE, DevOps, and production operations at Evoke (888 Holdings)**. Being close to real incidents shaped how I build software: reliability cannot be added after the demo.
 
@@ -62,7 +59,7 @@ Monitoring data is fragmented across alerts, logs, deployments, service context,
 
 - **Agent systems:** Python, FastAPI, n8n orchestration, bounded LangGraph execution, and retrieval over operational knowledge.
 - **Evidence over hallucination:** source-backed analysis, deterministic input/output guardrails, evaluation, and safe fallback behavior.
-- **Production-minded controls:** read-only defaults, human approval for potentially mutating actions, observability, and usage visibility.
+- **Production-minded controls:** read-only defaults, human approval for potentially mutating actions, observability, and usage visibility. **388 tests passing.**
 
 <details>
 <summary><b>🧭 See the incident flow and architecture decisions</b></summary>
@@ -84,7 +81,7 @@ flowchart TD
 
 ### The work behind PETER PAN
 
-[PITER AiOps](https://github.com/reem-mor/piter-aiops) was its earlier incident-triage foundation, integrating an AWS Bedrock Agent, runbook RAG, four Lambda action groups, and escalation previews. PETER PAN expands the product direction into a broader incident-intelligence architecture.
+[PITER AiOps](https://github.com/reem-mor/piter-aiops) was its earlier incident-triage foundation, integrating an AWS Bedrock Agent, runbook RAG, four Lambda action groups, and escalation previews. **290 tests passing.** PETER PAN expands the product direction into a broader incident-intelligence architecture.
 
 ## 🧩 Other selected engineering projects
 
@@ -92,7 +89,7 @@ flowchart TD
 Processes cybersecurity documents with **Gemini, n8n, and FastAPI**. Deterministic backend rules handle severity, data sensitivity, and routing rather than trusting free-form model output.
 
 **🤖 [Course Assistant Bot - Agentic Workflow Automation](https://github.com/reem-mor/course-assistant-bot)**  
-Bilingual Telegram assistant with **async Python, LangGraph routing, SQLAlchemy/Alembic, Docker, and automated tests**, integrating scheduling, learning content, and administrative workflows.
+Bilingual Telegram assistant with **async Python, LangGraph routing, SQLAlchemy/Alembic, and Docker**, covered by **224 tests**, for scheduling, learning content, and administrative workflows.
 
 <details>
 <summary><b>📚 More code: early RAG projects, AI experiments and DevOps practice</b></summary>
@@ -110,19 +107,19 @@ Bilingual Telegram assistant with **async Python, LangGraph routing, SQLAlchemy/
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,git,github,grafana&perline=8" alt="Cloud and operations: AWS, Docker, Kubernetes, Terraform, Linux, Git, GitHub, Grafana" width="470" />
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,gitlab,github,grafana&perline=8" alt="Cloud and operations: AWS, GCP, Docker, Kubernetes, Terraform, GitLab, GitHub, Grafana" width="470" />
 
 </div>
 
 **AI engineering:** Agentic AI · MCP · RAG · LangGraph · LangChain · AWS Bedrock · n8n · LLM evaluations · guardrails  
 **Software engineering:** Python · Java · TypeScript · FastAPI · REST APIs · SQL · pytest · backend integrations  
-**Cloud & reliability:** AWS · Docker · Kubernetes · Terraform · CI/CD · Grafana · incident response
+**Cloud & reliability:** AWS · GCP · Docker · Kubernetes · Terraform · Argo CD · GitLab CI/CD · Azure DevOps · Grafana · incident response
 
 <details>
 <summary><b>🎓 Education and additional training</b></summary>
 
 - **B.Sc. Computer Science**, The Open University of Israel (GPA 91).
-- **AI-Augmented Software Engineering**, Amdocs / Lab17 (2026) - 180-hour project-based program.
+- **AI-Augmented Software Engineering**, Amdocs (May–Aug 2026) — 180-hour project-based program.
 - **AI Agents & LLM Integration**, Lab17 (2025).
 
 </details>
