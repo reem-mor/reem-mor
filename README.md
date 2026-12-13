@@ -29,7 +29,7 @@
 
 ## 👨‍💻 From production incidents to enterprise AI
 
-I'm a **Generative AI Engineer at Amdocs (amaiz / Cognitive Core)**, working on a **multi-agent AI platform for enterprise telecom billing and customer care**. My work connects **LLM orchestration and MCP integrations** with backend APIs, Python validation, business rules, and automated test scenarios across critical customer and billing entities.
+I'm a **Generative AI Engineer at Amdocs (amAIz / Cognitive Core)**, working on a **multi-agent AI platform for enterprise telecom billing and customer care**. My work connects **LLM orchestration and MCP integrations** with backend APIs, Python validation, business rules, and automated test scenarios across critical customer and billing entities.
 
 Before AI engineering, I worked in **SRE, DevOps, and production operations at Evoke (888 Holdings)**. Being close to real incidents shaped how I build software: reliability cannot be added after the demo.
 
